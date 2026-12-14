@@ -103,3 +103,6 @@ Requires JDK 17 and Android SDK (API 35):
 
 Built by an 18-year-old freshman in Electrical Engineering & Intelligent Control who got tired of losing hours to short-form videos.
 Issues, PRs, and brutal feedback are welcome! If ScrollShift saved you even 10 minutes today, consider leaving a ⭐ on GitHub.
+
+**Need a custom offline Android utility app, MVP, or Python/FFmpeg automation pipeline?**
+👉 [Hire me on Fiverr](https://www.fiverr.com/xsyysc)
