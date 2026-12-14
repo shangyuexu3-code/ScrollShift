@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScrollShift</string>
+    <string name="app_tagline">Turn doomscrolling impulses into 2-minute AI micro-learning</string>
+    <string name="accessibility_service_label">ScrollShift · Doomscroll Brake</string>
+    <string name="accessibility_service_description">Detects when you open selected distracting apps (TikTok, Instagram, Douyin, etc.) to show a brief breathing pause and 2-minute AI micro-start gate. Zero chat reading, zero tracking, 100% offline.</string>
+
+    <!-- Active session banner -->
+    <string name="active_session_default">Micro-Start Active</string>
+    <string name="active_session_studying">Micro-Start active · Finish to log +1</string>
+    <string name="active_session_buffer">Scroll buffer active · Auto-brake at 00:00</string>
+    <string name="btn_stop_session">End</string>
+    <string name="toast_session_stopped">Timer stopped</string>
+    <string name="toast_guard_enabled">ScrollShift brake enabled</string>
+    <string name="toast_guard_paused">ScrollShift brake paused</string>
+
+    <!-- Today stats -->
+    <string name="stat_starts_label">Micro-Starts</string>
+    <string name="stat_blocked_label">Impulses Caught</string>
+    <string name="stat_streak_label">Streak</string>
+    <string name="stat_streak_value">%1$d d</string>
+
+    <!-- Permissions card -->
+    <string name="perm_card_title">Guard Permissions</string>
+    <string name="perm_status_all_ready">All ready ✓</string>
+    <string name="perm_status_partial">%1$d/3 ready</string>
+    <string name="perm_status_enabled">Enabled ✓</string>
+    <string name="perm_status_go">Enable →</string>
+    <string name="perm_overlay_title">1. Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Shows the calm breathing pause above distracting apps</string>
+    <string name="perm_accessibility_title">2. Accessibility Guard</string>
+    <string name="perm_accessibility_desc">Find “ScrollShift · Doomscroll Brake” and turn it on</string>
+    <string name="perm_notification_title">3. Notifications</string>
+    <string name="perm_notification_desc">Keeps buffer &amp; 2-min micro-start timers alive</string>
+    <string name="btn_preview_overlay">Preview Breathing Brake Gate</string>
+    <string name="toast_open_accessibility_guide">Find “ScrollShift · Doomscroll Brake” in Accessibility and enable it</string>
+    <string name="toast_enable_overlay_first">Enable “Display Over Other Apps” first</string>
+
+    <!-- AI micro-start card -->
+    <string name="ai_card_title">1-Tap AI Micro-Start</string>
+    <string name="ai_card_subtitle">Enter any topic — copies a zero-friction starter prompt when launching AI</string>
+    <string name="hint_study_topic">What do you want to learn? (e.g. Calculus / IELTS / Python)</string>
+    <string name="chip_prompt_icebreaker">Icebreaker</string>
+    <string name="chip_prompt_quiz">2-Min Quiz</string>
+    <string name="chip_prompt_feynman">Feynman Check</string>
+    <string name="chip_prompt_micro_step">Tiny Concept</string>
+    <string name="chip_prompt_custom">Custom</string>
+    <string name="prompt_custom_tap_hint">\n(Tap box to edit your custom prompt)</string>
+    <string name="toast_select_custom_prompt">Pick “Custom” above to write your own starter prompt</string>
+    <string name="btn_quick_start_study">Copy Prompt · Start %1$d-Min AI Session</string>
+    <string name="dialog_custom_prompt_title">Edit Custom AI Prompt</string>
+    <string name="dialog_custom_prompt_message">Use {topic} as a placeholder — it will automatically swap in your study topic.</string>
+    <string name="dialog_custom_prompt_default">I want to spend 2 minutes learning {topic}. Hook me with one fun, simple explanation to get started.</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- App binding card -->
+    <string name="binding_card_title">App Routing</string>
+    <string name="binding_ai_app_title">Target AI Learning App</string>
+    <string name="binding_ai_app_empty">Tap to choose (ChatGPT / Claude / Gemini / DeepSeek)</string>
+    <string name="binding_change">Change ›</string>
+    <string name="binding_blocked_title">Apps to Brake</string>
+    <string name="binding_blocked_empty">No apps selected yet</string>
+    <string name="binding_blocked_more">%1$s (%2$d apps)</string>
+    <string name="binding_manage">Manage ›</string>
+    <string name="dialog_pick_ai_title">Choose Your AI App</string>
+    <string name="dialog_pick_ai_recommended">★ %1$s (Recommended)</string>
+    <string name="toast_ai_bound">Bound AI app: %1$s</string>
+    <string name="dialog_pick_blocked_title">Choose Distracting Apps to Brake</string>
+    <string name="toast_blocked_updated">Brake list updated (%1$d apps)</string>
+    <string name="toast_no_launchable_apps">Could not read installed apps</string>
+
+    <!-- Cadence tuning card -->
+    <string name="cadence_card_title">Friction &amp; Cadence</string>
+    <string name="cadence_pause_label">Breathing pause before opening</string>
+    <string name="chip_pause_3">3s</string>
+    <string name="chip_pause_5">5s</string>
+    <string name="chip_pause_10">10s</string>
+    <string name="cadence_buffer_label">Optional “scroll a bit” buffer (hard stop at 00:00)</string>
+    <string name="buffer_strict">Strict Block</string>
+    <string name="chip_buffer_3">3 min</string>
+    <string name="chip_buffer_5">5 min</string>
+    <string name="chip_buffer_10">10 min</string>
+    <string name="cadence_study_label">Micro-start goal duration</string>
+    <string name="chip_study_2">2 min (Best)</string>
+    <string name="chip_study_5">5 min</string>
+    <string name="chip_study_10">10 min</string>
+    <string name="cadence_battery_tip">Tip: Set Battery Optimization for ScrollShift to “Unrestricted” in Android Settings so the guard stays active in the background.</string>
+
+    <!-- Overlay screens -->
+    <string name="overlay_prompt_card_label">Ready-to-paste AI starter prompt (auto-copied on tap)</string>
+    <string name="overlay_badge_preview">ScrollShift · Preview</string>
+    <string name="overlay_badge_brake">ScrollShift · Brake Gate</string>
+    <string name="overlay_headline_brake">Pause — opening %1$s</string>
+    <string name="overlay_subtitle_brake">The first %1$d min is the only hard part. Tap once to spark a quick session in %2$s?</string>
+    <string name="overlay_primary_brake">Learn %1$d min · Copy Prompt &amp; Open %2$s</string>
+    <string name="overlay_preview_study_toast">Preview: copies prompt and starts a %1$d-min micro-session</string>
+    <string name="overlay_timer_strict">LOCK</string>
+    <string name="overlay_secondary_strict">Strict mode enabled (adjust on home screen)</string>
+    <string name="overlay_secondary_cooling">Breathe (%1$ds) · Allow %2$d min</string>
+    <string name="overlay_timer_ready">READY</string>
+    <string name="overlay_secondary_allow">Still scroll %1$d min (hard stop when up)</string>
+    <string name="overlay_buffer_started_toast">Allowed %1$d min — I will pull you back when time is up</string>
+    <string name="overlay_preview_buffer_toast">Preview: enters a %1$d-min timed scroll buffer</string>
+    <string name="overlay_ghost_close_preview">Close preview</string>
+    <string name="overlay_ghost_go_home">Skip it, go home</string>
+
+    <string name="overlay_badge_expired">Time Is Up · Switch Now</string>
+    <string name="overlay_headline_expired">Your scroll buffer just ended!</string>
+    <string name="overlay_subtitle_expired">While you are paused, spend %1$d min in %2$s. Even asking 1 question counts as a win.</string>
+    <string name="overlay_primary_expired">Start %1$d-Min Micro-Start · Open %2$s</string>
+    <string name="overlay_secondary_hold">Hold 3s to extend +3 min</string>
+    <string name="overlay_hold_hint">A tiny bit of friction so you choose consciously, not on autopilot</string>
+    <string name="overlay_secondary_holding">Keep holding… %1$ds left</string>
+    <string name="overlay_extended_toast">Extended 3 min — switch when this timer ends</string>
+    <string name="overlay_ghost_put_down">Put phone down &amp; go home</string>
+
+    <string name="overlay_badge_studying">Micro-Start Active · Stay With It</string>
+    <string name="overlay_headline_studying">Almost done with this session!</string>
+    <string name="overlay_subtitle_studying">Looks like you slipped into %1$s. Ride your momentum back to %2$s and finish these %3$d min.</string>
+    <string name="overlay_primary_studying">Back to %1$s</string>
+    <string name="overlay_secondary_home">Go home</string>
+    <string name="overlay_ghost_end_study">End session early</string>
+
+    <string name="overlay_badge_completed">Micro-Start Complete +1</string>
+    <string name="overlay_timer_done">WIN</string>
+    <string name="overlay_headline_completed">You beat the hardest %1$d minutes!</string>
+    <string name="overlay_subtitle_completed">Starts today: %1$d · Streak: %2$d days\nKeep flowing if you want, or stop guilt-free.</string>
+    <string name="overlay_primary_completed">In the zone — keep going</string>
+    <string name="overlay_secondary_completed">Done for now — that’s a win</string>
+
+    <string name="overlay_show_failed_toast">Could not show overlay: %1$s</string>
+    <string name="overlay_enable_overlay_preview_toast">Enable “Display Over Other Apps” to preview the brake gate</string>
+    <string name="fallback_distracting_app">Distracting App</string>
+    <string name="fallback_ai_app">your AI app</string>
+
+    <!-- Notification & clipboard -->
+    <string name="notif_channel_name">ScrollShift Guard Status</string>
+    <string name="notif_channel_desc">Shows active scroll buffer and 2-minute AI micro-start timers</string>
+    <string name="notif_buffer_title">%1$s buffer · %2$s left</string>
+    <string name="notif_buffer_text">Will auto-remind you to shift into AI learning</string>
+    <string name="notif_studying_title">Micro-Start active · %1$s left</string>
+    <string name="notif_studying_text">Finish this quick session to log +1 today</string>
+    <string name="notif_idle_title">ScrollShift guarding · %1$d starts today</string>
+    <string name="notif_idle_text">%1$ds breathing brake active on selected apps</string>
+
+    <string name="clipboard_prompt_label">ScrollShift AI Starter Prompt</string>
+    <string name="toast_copied_pick_ai">Prompt copied! Pick your AI app on the home screen</string>
+    <string name="toast_copied_ai_missing">Prompt copied, but the selected AI app was not found</string>
+    <string name="toast_copied_launched_ai">Prompt copied! Just paste &amp; send in %1$s</string>
+</resources>

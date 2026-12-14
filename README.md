@@ -41,7 +41,7 @@ Getting started on studying or building is only hard for the **first 2 minutes**
 ## Privacy & Offline Guarantee
 
 Accessibility permissions should never be a black box.
-- **Zero `INTERNET` permission** in `AndroidManifest.xml` — ScrollShift is **architecturally incapable** of uploading analytics, usage history, or personal data.
+- **Zero `INTERNET` permission** in [`AndroidManifest.xml`](app/src/main/AndroidManifest.xml) — ScrollShift is **architecturally incapable** of uploading analytics, usage history, or personal data.
 - `AppGuardAccessibilityService` only listens to `TYPE_WINDOW_STATE_CHANGED` package names to detect when a blocked app opens. It **never** reads screen text, notifications, keystrokes, or messages.
 - Zero ads. Zero accounts. Zero subscriptions.
 
@@ -58,6 +58,33 @@ Accessibility permissions should never be a black box.
 4. Pick your **Target AI App** and **Apps to Brake**, enter a topic you want to learn, and tap **Preview Breathing Brake Gate** to test it instantly.
 
 > **Tip**: Set Battery Optimization for ScrollShift to **Unrestricted** in Android Settings so OEM battery savers don't kill the guard service.
+
+---
+
+## Architecture
+
+```text
+app/src/main/java/com/weiqi/start/
+├── core/
+│   ├── FocusStateManager.kt        # Pure, unit-tested finite state machine (IDLE / PLAYING_BUFFER / MICRO_STUDYING)
+│   └── AppLauncherHelper.kt        # Clipboard prompt copy, app picker, gentle haptics & permission helpers
+├── data/
+│   ├── PromptTemplates.kt          # Bilingual starter prompts & global/regional app presets
+│   └── WeiQiPrefs.kt               # Local SharedPreferences stats, streak & settings
+├── service/
+│   ├── AppGuardAccessibilityService.kt  # Foreground package detector (no content reading)
+│   └── GuardForegroundService.kt        # Countdown tick loop & ongoing notification
+└── ui/
+    └── GuardOverlayController.kt   # Breathing overlay & 3s long-press friction gate
+```
+
+### Build From Source
+
+Requires JDK 17 and Android SDK (API 35):
+
+```bash
+./gradlew testDebugUnitTest assembleDebug
+```
 
 ---
 

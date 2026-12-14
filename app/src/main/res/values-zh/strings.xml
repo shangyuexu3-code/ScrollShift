@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">微启 · ScrollShift</string>
+    <string name="app_tagline">拦住无意识刷短视频，用 AI 跨过最难的前 2 分钟</string>
+    <string name="accessibility_service_label">微启 · 短视频刹车守护</string>
+    <string name="accessibility_service_description">仅用于识别你是否打开了设定的娱乐应用（如抖音、TikTok、小红书），以便弹出冷静门与 2 分钟 AI 微启动引导，不读取任何聊天内容，100% 本地离线运行。</string>
+
+    <!-- Active session banner -->
+    <string name="active_session_default">微启动进行中</string>
+    <string name="active_session_studying">微启动学习中 · 坚持完就能打卡 +1</string>
+    <string name="active_session_buffer">缓冲倒计时中 · 到点将自动拉你回来</string>
+    <string name="btn_stop_session">结束计时</string>
+    <string name="toast_session_stopped">已结束当前计时</string>
+    <string name="toast_guard_enabled">已开启短视频刹车守护</string>
+    <string name="toast_guard_paused">已暂停守护</string>
+
+    <!-- Today stats -->
+    <string name="stat_starts_label">今日成功启动</string>
+    <string name="stat_blocked_label">今日拦下分心</string>
+    <string name="stat_streak_label">连续启动</string>
+    <string name="stat_streak_value">%1$d 天</string>
+
+    <!-- Permissions card -->
+    <string name="perm_card_title">守护权限就绪状态</string>
+    <string name="perm_status_all_ready">全部就绪 ✓</string>
+    <string name="perm_status_partial">%1$d/3 已开启</string>
+    <string name="perm_status_enabled">已开启 ✓</string>
+    <string name="perm_status_go">去开启 →</string>
+    <string name="perm_overlay_title">1. 悬浮窗权限（显示刹车门）</string>
+    <string name="perm_overlay_desc">用于在娱乐应用上方弹出冷静倒计时</string>
+    <string name="perm_accessibility_title">2. 无障碍守护（识别打开娱乐 App）</string>
+    <string name="perm_accessibility_desc">在无障碍中找到「微启 · 短视频刹车守护」并开启</string>
+    <string name="perm_notification_title">3. 通知栏权限（保活与倒计时）</string>
+    <string name="perm_notification_desc">实时显示缓冲倒计时或 2 分钟微启动剩余时间</string>
+    <string name="btn_preview_overlay">预览「呼吸刹车门」拦截效果</string>
+    <string name="toast_open_accessibility_guide">请在列表找到「微启 · 短视频刹车守护」并开启开关</string>
+    <string name="toast_enable_overlay_first">请先点击上方开启「悬浮窗权限」</string>
+
+    <!-- AI micro-start card -->
+    <string name="ai_card_title">AI 一键破冰微启动</string>
+    <string name="ai_card_subtitle">填一个模糊主题就行，跳转 AI 时自动复制破冰提问词</string>
+    <string name="hint_study_topic">今天想学什么？（如：高数积分 / 雅思口语 / Python）</string>
+    <string name="chip_prompt_icebreaker">极简破冰</string>
+    <string name="chip_prompt_quiz">2分钟微测</string>
+    <string name="chip_prompt_feynman">费曼反问</string>
+    <string name="chip_prompt_micro_step">最小知识点</string>
+    <string name="chip_prompt_custom">自定义</string>
+    <string name="prompt_custom_tap_hint">\n（点击此框可编辑自定义内容）</string>
+    <string name="toast_select_custom_prompt">选择「自定义」标签可编辑专属破冰词</string>
+    <string name="btn_quick_start_study">复制破冰词 · 立刻启动 %1$d 分钟学习</string>
+    <string name="dialog_custom_prompt_title">编辑自定义 AI 破冰词</string>
+    <string name="dialog_custom_prompt_message">可使用 【主题】 或 {topic} 占位符，启动时会自动替换成你填写的学习主题。</string>
+    <string name="dialog_custom_prompt_default">我现在想花 2 分钟学习【主题】，请先用最轻松的一句话带我入门。</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+
+    <!-- App binding card -->
+    <string name="binding_card_title">应用联动</string>
+    <string name="binding_ai_app_title">我的 AI 学习工具</string>
+    <string name="binding_ai_app_empty">未选择，点击挑选（ChatGPT / DeepSeek / 豆包）</string>
+    <string name="binding_change">更换 ›</string>
+    <string name="binding_blocked_title">需要拦住的娱乐应用</string>
+    <string name="binding_blocked_empty">未选择任何应用</string>
+    <string name="binding_blocked_more">%1$s 等 %2$d 个应用</string>
+    <string name="binding_manage">管理 ›</string>
+    <string name="dialog_pick_ai_title">选择你的 AI 学习工具</string>
+    <string name="dialog_pick_ai_recommended">★ %1$s（推荐 AI）</string>
+    <string name="toast_ai_bound">已绑定 AI 工具：%1$s</string>
+    <string name="dialog_pick_blocked_title">选择需要拦截的娱乐应用</string>
+    <string name="toast_blocked_updated">已更新拦截名单（共 %1$d 个）</string>
+    <string name="toast_no_launchable_apps">未获取到可启动应用列表</string>
+
+    <!-- Cadence tuning card -->
+    <string name="cadence_card_title">防拖延节奏微调</string>
+    <string name="cadence_pause_label">打开娱乐应用前的冷静停顿</string>
+    <string name="chip_pause_3">3 秒</string>
+    <string name="chip_pause_5">5 秒</string>
+    <string name="chip_pause_10">10 秒</string>
+    <string name="cadence_buffer_label">“再刷一会”缓冲时长（到点强弹窗中断）</string>
+    <string name="buffer_strict">硬核禁刷</string>
+    <string name="chip_buffer_3">3 分钟</string>
+    <string name="chip_buffer_5">5 分钟</string>
+    <string name="chip_buffer_10">10 分钟</string>
+    <string name="cadence_study_label">每次微启动目标时长</string>
+    <string name="chip_study_2">2 分钟（推荐）</string>
+    <string name="chip_study_5">5 分钟</string>
+    <string name="chip_study_10">10 分钟</string>
+    <string name="cadence_battery_tip">提示：国产安卓手机建议在系统「应用管理 → 省电策略」中将微启设为「无限制」，避免后台被清理。</string>
+
+    <!-- Overlay screens -->
+    <string name="overlay_prompt_card_label">已为你准备好 AI 破冰词（点击下方自动复制）</string>
+    <string name="overlay_badge_preview">微启 · 效果预览</string>
+    <string name="overlay_badge_brake">微启 · 刹车门</string>
+    <string name="overlay_headline_brake">先停一下，正要打开 %1$s</string>
+    <string name="overlay_subtitle_brake">最难的只是前 %1$d 分钟。点一下，直接把破冰词发给 %2$s 试试？</string>
+    <string name="overlay_primary_brake">先学 %1$d 分钟 · 复制破冰词并打开 %2$s</string>
+    <string name="overlay_preview_study_toast">预览：将复制破冰词并启动 %1$d 分钟微学习</string>
+    <string name="overlay_timer_strict">严</string>
+    <string name="overlay_secondary_strict">当前为硬核禁刷模式（可在首页调整）</string>
+    <string name="overlay_secondary_cooling">冷静等待 (%1$ds) · 再刷 %2$d 分钟</string>
+    <string name="overlay_timer_ready">准备</string>
+    <string name="overlay_secondary_allow">还是先刷 %1$d 分钟（到点强提醒）</string>
+    <string name="overlay_buffer_started_toast">已放行 %1$d 分钟，到点自动拉你回来</string>
+    <string name="overlay_preview_buffer_toast">预览：将进入 %1$d 分钟倒计时缓冲</string>
+    <string name="overlay_ghost_close_preview">关闭预览</string>
+    <string name="overlay_ghost_go_home">不刷了，回到桌面</string>
+
+    <string name="overlay_badge_expired">缓冲时间到 · 立刻切换</string>
+    <string name="overlay_headline_expired">“再玩一会”结束了！</string>
+    <string name="overlay_subtitle_expired">趁现在刚停下来，去 %2$s 学 %1$d 分钟，哪怕只问 1 个问题也算赢。</string>
+    <string name="overlay_primary_expired">开始 %1$d 分钟微启动 · 去 %2$s</string>
+    <string name="overlay_secondary_hold">长按 3 秒可再续 3 分钟</string>
+    <string name="overlay_hold_hint">刻意加一点点阻力，帮你确认自己是不是真的想继续刷</string>
+    <string name="overlay_secondary_holding">继续按住… 还差 %1$ds</string>
+    <string name="overlay_extended_toast">已续时 3 分钟，这次到点记得切换哦</string>
+    <string name="overlay_ghost_put_down">放下手机，回到桌面</string>
+
+    <string name="overlay_badge_studying">微启动进行中 · 防手滑</string>
+    <string name="overlay_headline_studying">还差一点就完成这次启动啦！</string>
+    <string name="overlay_subtitle_studying">刚才不小心点进了 %1$s，趁惯性还在，我们回到 %2$s 把这 %3$d 分钟走完。</string>
+    <string name="overlay_primary_studying">回到 %1$s 继续微启动</string>
+    <string name="overlay_secondary_home">先回桌面</string>
+    <string name="overlay_ghost_end_study">提前结束本次微启动</string>
+
+    <string name="overlay_badge_completed">启动成功 +1</string>
+    <string name="overlay_timer_done">完成</string>
+    <string name="overlay_headline_completed">你已经跨过最难的前 %1$d 分钟！</string>
+    <string name="overlay_subtitle_completed">今日成功启动 %1$d 次 · 已连续启动 %2$d 天\n现在可以趁热继续学，也可以心安理得收工。</string>
+    <string name="overlay_primary_completed">状态正好，继续自由学习</string>
+    <string name="overlay_secondary_completed">今天就到这，已经赢了</string>
+
+    <string name="overlay_show_failed_toast">弹出拦截页失败：%1$s</string>
+    <string name="overlay_enable_overlay_preview_toast">请先开启「悬浮窗权限」后再预览拦截页</string>
+    <string name="fallback_distracting_app">娱乐应用</string>
+    <string name="fallback_ai_app">AI 工具</string>
+
+    <!-- Notification & clipboard -->
+    <string name="notif_channel_name">微启守护状态</string>
+    <string name="notif_channel_desc">显示娱乐应用刹车倒计时与 2 分钟微启动状态</string>
+    <string name="notif_buffer_title">%1$s 缓冲倒计时 · 剩余 %2$s</string>
+    <string name="notif_buffer_text">到点将自动提醒你切回 AI 学习</string>
+    <string name="notif_studying_title">微启动进行中 · 剩余 %1$s</string>
+    <string name="notif_studying_text">坚持完这几分钟，今日启动 +1</string>
+    <string name="notif_idle_title">微启守护中 · 今日已启动 %1$d 次</string>
+    <string name="notif_idle_text">打开娱乐应用前将自动弹出 %1$d 秒刹车门</string>
+
+    <string name="clipboard_prompt_label">微启 AI 破冰词</string>
+    <string name="toast_copied_pick_ai">已复制 AI 破冰词，请先在首页选择你的 AI 学习 App</string>
+    <string name="toast_copied_ai_missing">已复制破冰词，但未找到已选 AI 应用，请重新选择</string>
+    <string name="toast_copied_launched_ai">已复制破冰词！切入 %1$s 后直接粘贴发送即可</string>
+</resources>
